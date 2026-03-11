@@ -1,0 +1,17 @@
+# Core
+numpy>=1.26,<2.0
+pandas>=2.3,<3.0
+
+# ML / Metrics
+scikit-learn>=1.8,<1.9
+
+# Visualization (used by helper_functions.py)
+matplotlib>=3.10,<3.11
+
+# Deep Learning
+tensorflow>=2.20,<2.21
+tensorflow-hub>=0.16,<0.17
+
+# Notebook runtime (recommended for reproducibility)
+notebook>=7.0
+ipykernel>=6.0
